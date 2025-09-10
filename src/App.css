@@ -1,0 +1,49 @@
+.app{
+    width: 350px;
+    height: 400px;
+    border: 1px solid  rgba(128, 128, 128, 0.091);
+    margin: 10px auto;
+    background-color: rgba(128, 128, 128, 0.091);
+}
+h1{
+    text-align: center;
+    margin-top: 20px;
+}
+.email{
+    display: block;
+    margin: 20px auto;
+    width: 80%;
+    font-size: 17px;
+    padding: 10px;
+    outline: none;
+}
+.password{
+    display: block;
+    margin: auto;
+    width: 80%;
+    font-size: 17px;
+    padding: 10px;
+    outline: none;
+}
+.btn{
+   margin-left: 123px;
+   margin-top: 20px;
+   background-color: black;
+   color: white;
+   font-size: 17px;
+   border: none;
+   padding: 10px 30px; 
+   cursor: pointer; 
+   border-radius: 20px; 
+}
+.btn:hover{
+    background-color: rgba(255, 68, 0, 0.858);
+}
+.phone{
+    display: block;
+    margin: 20px auto;
+    width: 80%;
+    font-size: 17px;
+    padding: 10px;
+    outline: none;
+}
